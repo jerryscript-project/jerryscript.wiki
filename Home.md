@@ -3,4 +3,4 @@ Welcome to the JerryScript wiki!
 ## JerryScript
 
 * Project Overview
-* License 
+* [License](https://github.com/Samsung/jerryscript/wiki/License)
