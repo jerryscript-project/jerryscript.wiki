@@ -4,3 +4,12 @@ Welcome to the JerryScript wiki!
 
 * Project Overview
 * [License](https://github.com/Samsung/jerryscript/wiki/License)
+
+## Getting Involved
+
+If you would like to join in development of this project;
+* Follow the [Development Process](https://github.com/Samsung/jerryscript/wiki/Development-Process)
+* For healthy community;
+  + Respect and acknowledge all contribution, suggestions and comments from the community
+  + All contribution, suggestions, comments and discussions should be public
+
