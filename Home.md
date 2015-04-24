@@ -2,7 +2,7 @@ Welcome to the JerryScript wiki!
 
 ## JerryScript
 
-* Project Overview(TBD)
+* [Project Internals](https://github.com/Samsung/jerryscript/wiki/Jerry-Internals)
 * [License](https://github.com/Samsung/jerryscript/wiki/License)
 
 ## Getting Involved
