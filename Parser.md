@@ -59,23 +59,42 @@ _Hints:_
 
 # Lexer
 
-The lexer splits input string on set of tokens. The token structure (jerry-core/parser/js/lexer.h) consists of three elements: token type, location of the token and optional data.
+The lexer splits input string on set of tokens. The token structure (jerry-core/parser/js/lexer.h) consists of three elements: token type, location of the token and optional data:
+```
+typedef struct
+{
+  locus loc;
+  token_type type;
+  literal_index_t uid;
+}
+token;
+```
 
-* Token type (`type`). Every token has its own specific type that is used by the parser to build the byte-code. All token types are listed in lexer.h header file.
-* Location of token (`locus`). It is just an index of first token's character at a string that represents the program.
-* Token specific data (`uid`) is hold by the corresponding literal. There are several huge types of tokens: identifier/string/number/boolean literal, small integer, keyword and punctuator.
-* Punctuators do not need any data, it is already implicitly stored in the token type.
+Location of token (`locus`). It is just an index of first token's character at a string that represents the program.
 
-Identifiers/string/number literals are represented by their uids (unique identifiers), which is an index of a literal inside an internal literals stack. This stack is moved to bytecode_data after parsing.
+Token types are are listed in lexer.h header file (`token_type` enum). Depending on token type, token specific data (`uid` field) has the different meaning.
 
-Boolean literal is simple, data (`uid`) contains only 0 or 1 for false or true accordingly.
-Finally, for small integers (0-255), data (`uid`) represents their value. The matching algorithm is straightforward - look at the first character of new token, recognize the type, and then just match the rest. Comments and space characters (except new line) are ignored, so they produce no token. The algorithm uses two pointers: buffer and token_start. The first one points to the next character of the input, the other one points to the first character of token, being matched, so-called current token.
+Token type | `uid` meaning
+------------|--------------
+TOK_KEYWORD | Keyword id, like KW_DO, KW_CONST, etc. (see `keyword` enum in lexer.h).
+TOK_NAME, TOK_STRING, TOK_NUMBER | Literal index in the stack of literals.
+TOK_BOOL | 0 - `false` <br> 1 - `true`
+TOK_SMALL_INT | Value of small integer (0-255).
+Other (punctuators) | Not used.
 
-The next token is matched only on demand, so there is no different scanner stage. However, every token is matched twice - during pre-parsing and parsing stages. Currently the lexer does not support any encoding except ASCII.  
-_Hint: To enable the support a programmer should just replace every occurrence of 'char' keyword (in terms of C programming language) to ecma_char_t._
+Token matching algorithm is straightforward - look at the first character of new token, recognize the type, and then just match the rest. Comments and space characters (except new line) are ignored, so they produce no token. The algorithm uses two pointers: buffer and token_start. The first one points to the next character of the input, the other one points to the first character of token, being matched, so-called current token.
 
-Also the lexer does not support regular expressions.
-_Hint: To enable the support, the parser shall provide a hook to the lexer, that shows whether a regexp literal is allowed at current context. Note, that if both regexp and division operation are allowed, the lexer should return a regexp._
+The lexer remembers two tokens during scan: current and previously seen. It also allows buffering one token to be rescanned (`lexer_save_token`) and setting scan position to any location in the file (`lexer_seek`).
+
+The parser uses lexer two scan file two times - during pre-parsing and parsing stages.
+
+Currently the lexer does not support any encoding except ASCII. Also the lexer does not support regular expressions.
+
+_Hints:_
+
+* _To enable the support a programmer should just replace every occurrence of 'char' keyword (in terms of C programming language) to ecma\_char\_t._
+
+* _To enable the support, the parser shall provide a hook to the lexer, that shows whether a regexp literal is allowed at current context. Note, that if both regexp and division operation are allowed, the lexer should return a regexp._
 
 # Opcodes dumper
 
