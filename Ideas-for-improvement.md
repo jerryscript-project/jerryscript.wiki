@@ -1,0 +1,26 @@
+- long/setjmp based exception handling
+
+  a = get_property(); // Gives back a valid pointer, or never returns -> an exception is thrown
+
+  // Pushed to the stack
+  b1 = pushNewBuffer(1000);
+  b2 = pushNewBuffer(1000);
+  b3 = pushNewBuffer(1000);
+  resizeBuffer(b2, 2000);
+
+  // end: these functions are ALWAYS successful
+  pb1 = releaseRawPointer(b1);
+  pb2 = releaseRawPointer(b2);
+  pb3 = releaseRawPointer(b3);
+
+- switch based interpreter
+  (register savings are unnecessary)
+
+- keep a few freed number values for faster number allocation
+
+- accelerate small integer computations (most JS numbers are small integer numbers)
+
+- performance: simple code -> less instruction (smaller binary), faster execution
+  use simple arrays, less fields
+
+- reference counting is costly, and frequent operation, but freeing unreferenced objects is rare
