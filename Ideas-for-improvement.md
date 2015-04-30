@@ -1,7 +1,9 @@
-- long/setjmp based exception handling
+- Implement long/setjmp based exception handling -> coding without error checking
 
-  a = get_property(); // Gives back a valid pointer, or never returns -> an exception is thrown
+Example:
+  a = get_property(); // Gives back a valid pointer, or never returns (an exception is thrown instead)
 
+Buffer management example:
   // Pushed to the stack
   b1 = pushNewBuffer(1000);
   b2 = pushNewBuffer(1000);
@@ -13,14 +15,15 @@
   pb2 = releaseRawPointer(b2);
   pb3 = releaseRawPointer(b3);
 
-- switch based interpreter
-  (register savings are unnecessary)
+- All in one: copy all source/header files into one file. Reduces binary size a lot.
 
-- keep a few freed number values for faster number allocation
+- Switch based interpreter (function calls saves registers -> unnecessary)
 
-- accelerate small integer computations (most JS numbers are small integer numbers)
+- Keep a few freed number values for faster number allocation (for math heavy tests)
 
-- performance: simple code -> less instruction (smaller binary), faster execution
+- Accelerate small integer computations (most JS numbers are small integer numbers)
+
+- Performance: simple code -> less instruction (smaller binary), faster execution
   use simple arrays, less fields
 
-- reference counting is costly, and frequent operation, but freeing unreferenced objects is rare
+- Reference counting is costly, and frequent operation, but freeing unreferenced objects is rare
