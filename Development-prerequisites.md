@@ -13,11 +13,15 @@ and need to be installed manually:
 * cmake >= 2.8.12.2
 * make >= 3.81
 * bash >= 4.3.11
-* cppcheck prerequisites:
- * libpcre: sudo apt-get install libpcre3 libpcre3-dev
-* vera++ prerequisites:
- * tcl, tk: sudo apt-get install tcl8.6 tcl8.6-dev tk8.6-dev
- * boost: sudo apt-get install libboost-all-dev
+* cppcheck prerequisites: libpcre
+```
+sudo apt-get install libpcre3 libpcre3-dev
+```
+* vera++ prerequisites: tcl, tk and boost
+```
+sudo apt-get install tcl8.6 tcl8.6-dev tk8.6-dev
+sudo apt-get install libboost-all-dev
+```
 * Several shell utilities:
  * find
  * bc
