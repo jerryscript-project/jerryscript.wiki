@@ -47,4 +47,4 @@ It should have no errors if it is ok.
 ```
 make precommit -j
 ```
-This will check any problems in your modifications. may take some time depending on your machine.
+This will check any problems in your modifications. may take some time depending on your machine. This is necessary before pull requests but can omit for local commits. 
