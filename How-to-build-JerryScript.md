@@ -15,7 +15,12 @@ It's based on Ubuntu Linux 14.04 LTS. You may need to read https://github.com/Sa
 ```
 make
 ```
-It'll build all supporting platforms and mods. It may take a while.
+For the first time of the make, it'll prepare prerequisites with next message. It may take some time so go grab some coffee.
+```
+Setting up prerequisites... (log file: ./build/prerequisites/prerequisites.log)
+```
+
+After prerequisites are prepared, make will build all supporting platforms and mods. It may also take a while.
 
 If only debug version for linux for development, just do as;
 ```
