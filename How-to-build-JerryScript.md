@@ -2,12 +2,12 @@ This is very simple way of compiling JerryScript. (Please add more so to guide h
 
 ## Building
 
-It's based on Ubuntu Linux 14.04 LTS. 
+It's based on Ubuntu Linux 14.04 LTS. You may need to read https://github.com/Samsung/jerryscript/wiki/Prerequisites before starting.
 
 ```
 make
 ```
-It'll build all supporting platforms and mods.
+It'll build all supporting platforms and mods. It may take a while.
 
 If only debug version for linux for development, just do as;
 ```
