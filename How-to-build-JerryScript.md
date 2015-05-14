@@ -1,5 +1,13 @@
 This is very simple way of compiling JerryScript. (Please add more so to guide how to build.)
 
+## Get the source
+
+You may know this.
+```
+git clone https://github.com/Samsung/jerryscript.git
+cd jerryscript
+```
+
 ## Building
 
 It's based on Ubuntu Linux 14.04 LTS. You may need to read https://github.com/Samsung/jerryscript/wiki/Prerequisites before starting.
