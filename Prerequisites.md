@@ -20,7 +20,7 @@ sudo apt-get install gcc-arm-none-eabi
 * bash >= 4.3.11
 * cppcheck prerequisites: libpcre
 ```
-sudo apt-get install libpcre3 libpcre3-dev
+sudo apt-get install cmake libpcre3 libpcre3-dev
 ```
 * vera++ prerequisites: tcl, tk and boost
 ```
