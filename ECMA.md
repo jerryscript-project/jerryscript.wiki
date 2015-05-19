@@ -1,4 +1,4 @@
-# 4. ECMA
+# ECMA
 
 ECMA component of the engine is responsible for following notions:
 - Data representation
