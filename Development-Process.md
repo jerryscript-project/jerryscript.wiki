@@ -7,6 +7,7 @@ If you have a question about JerryScript code, have trouble any documentation, w
 * **enhancement** : feature enhancement proposal
 * **feature request** : new feature proposal
 * **question** : any questions on the project
+
 and so on.
 
 ***
