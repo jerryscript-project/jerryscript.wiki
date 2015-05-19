@@ -4,13 +4,10 @@ If you have a question about JerryScript code, have trouble any documentation, w
 
 **There are several labels on the Issue. Please choose proper labels on the purpose.**
 * **bug**
-* **community** : any issues on the community operation
 * **enhancement** : feature enhancement proposal
-* **help wanted**
-* **new feature request(proposal)** : new feature proposal
-* **project announcement** : general announcement on the project such as new release, new Maintainer/Committer and so on
+* **feature request** : new feature proposal
 * **question** : any questions on the project
-
+and so on.
 
 ***
 
