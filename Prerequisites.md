@@ -10,9 +10,9 @@ However, there are some dependencies, that are not installed
 automatically, and need to be installed manually: \* gcc / g++
 (recommended \>= 4.8.2) \* native \* arm-none-eabi
 
-```
-sudo apt-get install gcc-arm-none-eabi
-```
+   ```
+   sudo apt-get install gcc-arm-none-eabi
+   ```
 
 - cmake \>= 2.8.12.2
 - make \>= 3.81
