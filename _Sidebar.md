@@ -1,1 +1,0 @@
-[How to Build](https://github.com/Samsung/jerryscript/wiki/How-to-build-JerryScript)
