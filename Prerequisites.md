@@ -7,8 +7,10 @@ Upon first build in a repository, make would try to setup prerequisites, necessa
 - vera++ 1.2.1
 
 However, there are some dependencies, that are not installed
-automatically, and need to be installed manually: \* gcc / g++
-(recommended \>= 4.8.2) \* native \* arm-none-eabi
+automatically, and need to be installed manually:
+- gcc / g++ (recommended \>= 4.8.2)
+  - native
+  - arm-none-eabi
 
    ```
    sudo apt-get install gcc-arm-none-eabi
