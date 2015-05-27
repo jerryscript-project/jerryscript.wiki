@@ -18,14 +18,18 @@ sudo apt-get install gcc-arm-none-eabi
 - make \>= 3.81
 - bash \>= 4.3.11
 - cppcheck requires `libpcre`
+
    ```
    sudo apt-get install cmake libpcre3 libpcre3-dev
    ```
+
 - vera++ requires `tcl`, `tk` and `boost`
+
    ```
    sudo apt-get install tcl8.6 tcl8.6-dev tk8.6-dev
    sudo apt-get install libboost-all-dev
    ```
+
 Several shell utilities:
 - find
 - bc
