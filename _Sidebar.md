@@ -3,6 +3,7 @@
 **About**
 - [Releases](Releases)
 - [Roadmap](Roadmap)
+- [Maintainers](Maintainers)
 - [License](License)
 
 **Documentation**
