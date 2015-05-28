@@ -14,7 +14,7 @@
 
 ### August
 - [ ] Footprint optimization of engine.
-- [ ] [Complete implementation of build-ins](https://github.com/Samsung/jerryscript/milestones/ECMA%20builtins). 
+- [ ] [Complete implementation of built-ins](https://github.com/Samsung/jerryscript/milestones/ECMA%20builtins). 
 
 ### September
 - [ ] TBD
