@@ -10,4 +10,4 @@
 ### ECMA built-ins
 - Zoltan Herczeg
 - Dániel Bátyai
-- Gál Péter
+- Péter Gál
