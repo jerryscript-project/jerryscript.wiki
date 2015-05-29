@@ -4,7 +4,7 @@
   - [ ] [Implement literal storage](https://github.com/Samsung/jerryscript/issues/45).
   - [ ] [Unicode support](https://github.com/Samsung/jerryscript/issues/49).
   - [ ] [Support escape sequences](https://github.com/Samsung/jerryscript/issues/50).
-  - [ ] [Enable Arguments object](https://github.com/Samsung/jerryscript/issues/53).
+  - [x] [Enable Arguments object](https://github.com/Samsung/jerryscript/issues/53).
   - [ ] [Support labelled statements](https://github.com/Samsung/jerryscript/issues/52).
   - [ ] [Implement for-in statement](https://github.com/Samsung/jerryscript/issues/51).
   - [ ] [Support eval](https://github.com/Samsung/jerryscript/issues/48).
