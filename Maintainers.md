@@ -8,6 +8,6 @@
 - Ruben Ayrapetyan
 
 ### ECMA built-ins
-- Zoltan Herczeg
+- Zoltán Herczeg
 - Dániel Bátyai
 - Péter Gál
