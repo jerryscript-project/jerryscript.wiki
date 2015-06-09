@@ -5,6 +5,7 @@
 - [Roadmap](Roadmap)
 - [Maintainers](Maintainers)
 - [License](License)
+- [Governance]
 
 **Documentation**
 - [How to Build](How-to-Build)
