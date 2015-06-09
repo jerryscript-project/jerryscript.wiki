@@ -15,7 +15,7 @@ If you would like to join in development of this project:
 - [Roadmap](Roadmap)
 - [Maintainers](Maintainers)
 - [License](License)
-- [Governance]
+- [Governance](Governance)
 
 ## Documentation
 - [How to Build](How-to-Build)
