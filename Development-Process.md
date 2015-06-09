@@ -29,7 +29,7 @@ The sign-off is a simple line at the end of the explanation for the patch, which
 
 #### 4. Code review
 
-Code review can be performed by all the members of the Project (not just Maintainers and Committers). Members can review code changes and share their opinion by comments with the following principles:
+Code review can be performed by all the members of the Project (not just Maintainers and Committers, please refer [Peer Review](Approval-Path-for-PR) ). Members can review code changes and share their opinion by comments with the following principles:
 
 * Discuss code; never discuss the code's author.
 * Respect and acknowledge contributions, suggestions, and comments.
