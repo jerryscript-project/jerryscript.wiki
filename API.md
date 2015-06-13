@@ -511,8 +511,7 @@ jerry_api_call_function (jerry_api_object_t *function_object_p,
                                             &ret_val,
                                             NULL, 0);
 
-      if (is_ok)
-      {
+      if (is_ok) {
         ... // handle return value
 
         jerry_api_release_value (&ret_val);
@@ -564,8 +563,7 @@ If call was performed successfully, returned value should be freed with [[jerry_
                                                &ret_val,
                                                NULL, 0);
 
-      if (is_ok)
-      {
+      if (is_ok) {
         ... // handle return value
 
         jerry_api_release_value (&ret_val);
