@@ -8,7 +8,7 @@ The Jerryscript JS engine can be embedded into any application, providing way to
 #include "jerry.h"
 
 int
-main (int argc, char **argv[]) {
+main (int argc, char *argv[]) {
   char script [] = "print ('Hello, World!');";
 
   jerry_init (JERRY_FLAG_EMPTY);
