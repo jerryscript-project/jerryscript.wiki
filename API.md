@@ -188,7 +188,176 @@ jerry_api_eval (const char *source_p,
 }
 ```
 <br />
+### jerry_api_create_string
 
+###### Summary
+Create JS string
+
+Upon the JS string becomes unused, it should be released using [[jerry_api_release_string|API#jerry_api_release_string]].
+
+###### Prototype
+
+```jerry_api_string_t* jerry_api_create_string (const char *v)```
+
+ - `v` - value of string to create;
+ - returned value is pointer to descriptor of created string.
+
+
+###### See also
+ - [[jerry_api_acquire_string|API#jerry_api_acquire_string]]
+ - [[jerry_api_release_string|API#jerry_api_release_string]]
+
+###### Example
+```
+{
+  jerry_api_string_t *string_p = jerry_api_create_string ("abc");
+
+  ...
+
+  jerry_api_release_string (string_p);
+}
+```
+<br />
+### jerry_api_acquire_string
+
+###### Summary
+ Acquire new pointer to the string for usage outside of the engine
+ 
+ The acquired pointer should be released with [[jerry_api_release_string|API#jerry_api_release_string]].
+
+###### Prototype
+
+```jerry_api_string_t* jerry_api_acquire_string (jerry_api_string_t *string_p)```
+
+ - `string_p` - pointer to the string;
+ - returned value - new pointer to the string.
+
+###### See also
+ - [[jerry_api_release_string|API#jerry_api_release_string]]
+ - [[jerry_api_create_string|API#jerry_api_create_string]]
+
+###### Example
+```
+{
+  jerry_api_string_t *str_pointer1_p = jerry_api_create_string ("abc");
+  jerry_api_string_t *str_pointer2_p = jerry_api_acquire_string (str_pointer1_p);
+
+  ... // usage of both pointers
+
+  jerry_api_release_string (str_pointer1_p);
+
+  ... // usage of str_pointer2_p pointer
+
+  jerry_api_release_string (str_pointer2_p);
+}
+```
+<br />
+### jerry_api_release_string
+
+###### Summary
+ Release specified pointer to the string
+
+###### Prototype
+
+```void jerry_api_release_string (jerry_api_string_t *string_p)```
+
+###### See also
+ - [[jerry_api_acquire_string|API#jerry_api_acquire_string]]
+ - [[jerry_api_create_string|API#jerry_api_create_string]]
+
+###### Example
+```
+{
+  jerry_api_string_t *str_pointer1_p = jerry_api_create_string ("abc");
+  jerry_api_string_t *str_pointer2_p = jerry_api_acquire_string (str_pointer1_p);
+
+  ... // usage of both pointers
+
+  jerry_api_release_string (str_pointer1_p);
+
+  ... // usage of str_pointer2_p pointer
+
+  jerry_api_release_string (str_pointer2_p);
+}
+```
+<br />
+###
+
+###### Summary
+###### Prototype
+
+``` ```
+###### See also
+###### Example
+```
+```
+<br />
+###
+
+###### Summary
+###### Prototype
+
+``` ```
+###### See also
+###### Example
+```
+```
+<br />
+###
+
+###### Summary
+###### Prototype
+
+``` ```
+###### See also
+###### Example
+```
+```
+<br />
+###
+
+###### Summary
+###### Prototype
+
+``` ```
+###### See also
+###### Example
+```
+```
+<br />
+###
+
+###### Summary
+###### Prototype
+
+``` ```
+###### See also
+###### Example
+```
+```
+<br />
+###
+
+###### Summary
+###### Prototype
+
+``` ```
+###### See also
+###### Example
+```
+```
+<br />
+###
+
+###### Summary
+###### Prototype
+
+``` ```
+###### See also
+###### Example
+```
+```
+<br />
 ###
 
 ###### Summary
