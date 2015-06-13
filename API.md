@@ -50,6 +50,8 @@ JS values, received from engine, are inaccessible after the cleanup.
 ###### Summary
 Parse specified script to execute in Global scope.
 
+Current API doesn't permit replacement or modification of Global scope's code without engine restart,
+so `jerry_parse` could be invoked only once between `jerry_init` and `jerry_cleanup`.
 ###### Prototype
 
 ```bool jerry_parse (const char* source_p, size_t source_size)```
@@ -73,6 +75,35 @@ Parse specified script to execute in Global scope.
  }
 ```
 <br />
+### jerry_run
+
+###### Summary
+Run Global scope's code.
+
+The code should be previously registered through `jerry_parse`.
+
+###### Prototype
+
+```jerry_completion_code_t jerry_run (void)```
+
+Returned completion code indicates whether run performed successfully (`JERRY_COMPLETION_CODE_OK`), or an unhandled JS exception occured (`JERRY_COMPLETION_CODE_UNHANDLED_EXCEPTION`).
+###### See also
+ - [[jerry_parse|API#jerry_parse]]
+
+###### Example
+```
+ {
+   jerry_init (JERRY_FLAG_ENABLE_LOG);
+
+   char script [] = "print ('Hello, World!');";
+   jerry_parse (script, strlen (script));
+
+   jerry_run ();
+
+   jerry_cleanup ();
+ }
+```
+<br />
 ###
 
 ###### Summary
@@ -81,3 +112,6 @@ Parse specified script to execute in Global scope.
 ``` ```
 ###### See also
 ###### Example
+```
+```
+<br />
