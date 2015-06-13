@@ -239,16 +239,16 @@ Upon the JS string becomes unused, all pointers to it should be released using [
 ###### Example
 ```
 {
-  jerry_api_string_t *str_pointer1_p = jerry_api_create_string ("abc");
-  jerry_api_string_t *str_pointer2_p = jerry_api_acquire_string (str_pointer1_p);
+  jerry_api_string_t *str_ptr1_p = jerry_api_create_string ("abc");
+  jerry_api_string_t *str_ptr2_p = jerry_api_acquire_string (str_ptr1_p);
 
   ... // usage of both pointers
 
-  jerry_api_release_string (str_pointer1_p);
+  jerry_api_release_string (str_ptr1_p);
 
-  ... // usage of str_pointer2_p pointer
+  ... // usage of str_ptr2_p pointer
 
-  jerry_api_release_string (str_pointer2_p);
+  jerry_api_release_string (str_ptr2_p);
 }
 ```
 <br />
@@ -268,16 +268,16 @@ Upon the JS string becomes unused, all pointers to it should be released using [
 ###### Example
 ```
 {
-  jerry_api_string_t *str_pointer1_p = jerry_api_create_string ("abc");
-  jerry_api_string_t *str_pointer2_p = jerry_api_acquire_string (str_pointer1_p);
+  jerry_api_string_t *str_ptr1_p = jerry_api_create_string ("abc");
+  jerry_api_string_t *str_ptr2_p = jerry_api_acquire_string (str_ptr1_p);
 
   ... // usage of both pointers
 
-  jerry_api_release_string (str_pointer1_p);
+  jerry_api_release_string (str_ptr1_p);
 
-  ... // usage of str_pointer2_p pointer
+  ... // usage of str_ptr2_p pointer
 
-  jerry_api_release_string (str_pointer2_p);
+  jerry_api_release_string (str_ptr2_p);
 }
 ```
 <br />
@@ -332,16 +332,16 @@ Upon the JS object becomes unused, all pointers to it should be released using [
 ###### Example
 ```
 {
-  jerry_api_object_t *obj_pointer1_p = jerry_api_create_object ("abc");
-  jerry_api_object_t *obj_pointer2_p = jerry_api_acquire_object (obj_pointer1_p);
+  jerry_api_object_t *obj_ptr1_p = jerry_api_create_object ("abc");
+  jerry_api_object_t *obj_ptr2_p = jerry_api_acquire_object (obj_ptr1_p);
 
   ... // usage of both pointers
 
-  jerry_api_release_object (obj_pointer1_p);
+  jerry_api_release_object (obj_ptr1_p);
 
-  ... // usage of obj_pointer2_p pointer
+  ... // usage of obj_ptr2_p pointer
 
-  jerry_api_release_object (obj_pointer2_p);
+  jerry_api_release_object (obj_ptr2_p);
 }
 ```
 <br />
@@ -361,104 +361,80 @@ Upon the JS object becomes unused, all pointers to it should be released using [
 ###### Example
 ```
 {
-  jerry_api_object_t *obj_pointer1_p = jerry_api_create_object ("abc");
-  jerry_api_object_t *obj_pointer2_p = jerry_api_acquire_object (obj_pointer1_p);
+  jerry_api_object_t *obj_ptr1_p = jerry_api_create_object ("abc");
+  jerry_api_object_t *obj_ptr2_p = jerry_api_acquire_object (obj_ptr1_p);
 
   ... // usage of both pointers
 
-  jerry_api_release_object (obj_pointer1_p);
+  jerry_api_release_object (obj_ptr1_p);
 
-  ... // usage of obj_pointer2_p pointer
+  ... // usage of obj_ptr2_p pointer
 
-  jerry_api_release_object (obj_pointer2_p);
+  jerry_api_release_object (obj_ptr2_p);
 }
 ```
 <br />
-###
+### jerry_api_is_function
 
 ###### Summary
+ Check whether the specified object is a function object.
+
 ###### Prototype
 
-``` ```
+```bool jerry_api_is_function (const jerry_api_object_t* object_p)```
+
+ - `object_p` - object to check;
+ - returned value - just boolean, indicating whether the specified object can be called as function.
+
 ###### See also
+ - [[jerry_api_value_t|API#jerry_api_value_t]]
+ - [[jerry_api_is_constructor|API#jerry_api_is_constructor]]
+ - [[jerry_api_call_function|API#jerry_api_call_function]]
+
 ###### Example
 ```
+{
+  jerry_api_value_t val;
+
+  ... // receiving val
+
+  if (val.type == JERRY_API_DATA_TYPE_OBJECT) {
+    if (jerry_api_is_function (val.v_object)) {
+      // the object is function object
+    }
+  }
+}
 ```
 <br />
-###
+### jerry_api_is_constructor
 
 ###### Summary
+ Check whether the specified object is a constructor function object.
+
 ###### Prototype
 
-``` ```
+```bool jerry_api_is_constructor (const jerry_api_object_t* object_p)```
+
+ - `object_p` - object to check;
+ - returned value - just boolean, indicating whether the specified object can be called as constructor.
+
 ###### See also
+ - [[jerry_api_value_t|API#jerry_api_value_t]]
+ - [[jerry_api_is_function|API#jerry_api_is_function]]
+ - [[jerry_api_construct_object|API#jerry_api_construct_object]]
+
 ###### Example
 ```
-```
-<br />
-###
+{
+  jerry_api_value_t val;
 
-###### Summary
-###### Prototype
+  ... // receiving val
 
-``` ```
-###### See also
-###### Example
-```
-```
-<br />
-###
-
-###### Summary
-###### Prototype
-
-``` ```
-###### See also
-###### Example
-```
-```
-<br />
-###
-
-###### Summary
-###### Prototype
-
-``` ```
-###### See also
-###### Example
-```
-```
-<br />
-###
-
-###### Summary
-###### Prototype
-
-``` ```
-###### See also
-###### Example
-```
-```
-<br />
-###
-
-###### Summary
-###### Prototype
-
-``` ```
-###### See also
-###### Example
-```
-```
-<br />
-###
-
-###### Summary
-###### Prototype
-
-``` ```
-###### See also
-###### Example
-```
+  if (val.type == JERRY_API_DATA_TYPE_OBJECT) {
+    if (jerry_api_is_constructor (val.v_object)) {
+      // the object is constructor function object
+    }
+  }
+}
 ```
 <br />
