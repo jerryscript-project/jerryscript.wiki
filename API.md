@@ -104,7 +104,7 @@ Returned completion code indicates whether run performed successfully (`JERRY_CO
  }
 ```
 <br />
-### jerry_api_value_t (JS value)
+### jerry_api_value_t
 
 ###### Summary
 The data type represents any JS value that can be sent to / received from the engine.
@@ -174,7 +174,7 @@ jerry_api_eval (const char *source_p,
 
 ###### See also
  - `jerry_api_create_external_function`
- - [[jerry_api_value_t|API#jerry_api_value_t (JS value)]]
+ - [[jerry_api_value_t|API#jerry_api_value_t]]
 
 ###### Example
 ```
