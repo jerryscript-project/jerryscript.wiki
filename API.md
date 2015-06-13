@@ -174,7 +174,7 @@ jerry_api_eval (const char *source_p,
 
 ###### See also
  - `jerry_api_create_external_function`
- - [[jerry_api_value_t|API#jerry_api_value_t]]
+ - [[jerry_api_value_t|API#jerry_api_value_t (JS value)]]
 
 ###### Example
 ```
