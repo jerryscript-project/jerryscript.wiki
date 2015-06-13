@@ -521,3 +521,56 @@ jerry_api_call_function (jerry_api_object_t *function_object_p,
   }
 }
 ```
+
+### jerry_api_construct_object
+
+###### Summary
+Construct object invoking specified function object as constructor.
+
+###### Prototype
+```
+bool
+jerry_api_construct_object (jerry_api_object_t *function_object_p,
+                            jerry_api_value_t *retval_p,
+                            const jerry_api_value_t args_p[],
+                            uint16_t args_count)
+```
+
+- `function_object_p` - the function object to invoke;
+- `retval_p` - return value of function invoked as constructor, i.e. like with 'new' operator (output parameter);
+- `args_p`, `args_count` - array of arguments and number of them;
+- returned value - true, if call was performed successfully, i.e.:
+  - specified object is a constructor function object;
+  - no unhandled exceptions were thrown in connection with the call.
+
+If call was performed successfully, returned value should be freed with [[jerry_api_release_value|API#jerry_api_release_value]] just when it becomes unnecessary.
+
+###### See also
+ - [[jerry_api_is_constructor|API#jerry_api_is_constructor]]
+ - [[jerry_api_value_t|API#jerry_api_value_t]]
+
+###### Example
+```
+{
+  jerry_api_value_t val;
+
+  ... // receiving val
+
+  if (val.type == JERRY_API_DATA_TYPE_OBJECT) {
+    if (jerry_api_is_constructor (val.v_object)) {
+      jerry_api_value_t ret_val;
+
+      bool is_ok = jerry_api_construct_object (val.v_object,
+                                               &ret_val,
+                                               NULL, 0);
+
+      if (is_ok)
+      {
+        ... // handle return value
+
+        jerry_api_release_value (&ret_val);
+      }
+    }
+  }
+}
+```
