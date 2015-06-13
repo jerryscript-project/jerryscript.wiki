@@ -438,3 +438,60 @@ Upon the JS object becomes unused, all pointers to it should be released using [
 }
 ```
 <br />
+### jerry_api_call_function
+
+###### Summary
+Call function object.
+
+###### Prototype
+
+```
+bool
+jerry_api_call_function (jerry_api_object_t *function_object_p,
+                         jerry_api_object_t *this_arg_p,
+                         jerry_api_value_t *retval_p,
+                         const jerry_api_value_t args_p[],
+                         uint16_t args_count)
+```
+
+ - `function_object_p` - the function object to call;
+ - `this_arg_p` - object to use as 'this' during the invocation, or NULL - to set the Global object as 'this';
+ - `retval_p` - function's return value (output parameter);
+ - `args_p`, `args_count` - array of arguments and number of them;
+ - returned value - true, if call was performed successfully, i.e.:
+   - specified object is a function object (see also jerry_api_is_function);
+   - no unhandled exceptions were thrown in connection with the call.
+
+ If call was performed successfully, returned value should be freed with [[jerry_api_release_value|API#jerry_api_release_value]] just when it becomes unnecessary.
+
+###### See also
+ - [[jerry_api_is_function|API#jerry_api_is_function]]
+ - [[jerry_api_value_t|API#jerry_api_value_t]]
+
+###### Example
+```
+{
+  jerry_api_value_t val;
+
+  ... // receiving val
+
+  if (val.type == JERRY_API_DATA_TYPE_OBJECT) {
+    if (jerry_api_is_function (val.v_object)) {
+      jerry_api_value_t ret_val;
+
+      bool is_ok = jerry_api_call_function (val.v_object,
+                                            NULL,
+                                            &ret_val,
+                                            NULL, 0);
+
+      if (is_ok)
+      {
+        ... // handle return value
+
+        jerry_api_release_value (&ret_val);
+      }
+    }
+  }
+}
+```
+<br />
