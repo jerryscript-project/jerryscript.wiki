@@ -104,6 +104,52 @@ Returned completion code indicates whether run performed successfully (`JERRY_CO
  }
 ```
 <br />
+### jerry_api_value_t (JS value)
+
+###### Summary
+The data type represents any JS value that can be sent to / received from the engine.
+
+Type of value is identified by `jerry_api_value_t::type`, and can be one of the following:
+ - `JERRY_API_DATA_TYPE_UNDEFINED` - JS undefined;
+ - `JERRY_API_DATA_TYPE_NULL` - JS null;
+ - `JERRY_API_DATA_TYPE_BOOLEAN` - boolean;
+ - `JERRY_API_DATA_TYPE_FLOAT64` - number;
+ - `JERRY_API_DATA_TYPE_STRING` - string;
+ - `JERRY_API_DATA_TYPE_OBJECT` - reference to JS object.
+
+###### Structure
+
+```
+typedef struct jerry_api_value_t
+{
+  jerry_api_data_type_t type; /**< argument data type */
+
+  union
+  {
+    bool v_bool; /**< boolean */
+
+    float v_float32; /**< 32-bit float */
+    double v_float64; /**< 64-bit float */
+
+    uint32_t v_uint32; /**< number converted 32-bit unsigned integer */
+
+    union
+    {
+      jerry_api_string_t *v_string; /**< pointer to a JS string */
+      jerry_api_object_t *v_object; /**< pointer to a JS object */
+    };
+  };
+} jerry_api_value_t;
+```
+
+###### See also
+ - `jerry_api_string_t`
+ - `jerry_api_object_t`
+ - `jerry_api_eval`
+ - `jerry_api_call_function`
+ - `jerry_api_construct_object`
+
+<br />
 ###
 
 ###### Summary
