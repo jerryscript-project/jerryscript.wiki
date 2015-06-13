@@ -4,33 +4,19 @@ The Jerryscript JS engine can be embedded into any application, providing way to
 ###### Let's watch on the simplest way to start a JS script in your application: ######
 
 ```
+#include <string.h>
 #include "jerry.h"
 
-bool
-run_js (const char js_code [])
-{
+int
+main (int argc, char **argv[]) {
+  char script [] = "print ('Hello, World!');";
+
   jerry_init (JERRY_FLAG_EMPTY);
 
-  bool is_syntax_ok = jerry_parse (js_code, strlen (js_code));
-
-  if (syntax_ok)
-  {
-    jerry_completion_code_t ret_code = jerry_run ();
-
-    return true;
-  }
-  else
-  {
-    return false;
-  }
+  jerry_parse (script, strlen (script));
+  jerry_run ();
 
   jerry_cleanup ();
-}
-
-int
-main (int argc, char **argv[])
-{
-  run_js ("print ('Hello, World!');");
 }
 ```
 
@@ -41,3 +27,44 @@ Hello, World!
 
 Let's construct simple JS shell.
 
+```
+#include <stdio.h>
+#include <string.h>
+#include "jerry.h"
+
+static void
+print_value (const jerry_api_value_t *value_p) {
+  // printing JS value
+}
+
+int
+main (int argc, char **argv[]) {
+  jerry_init (JERRY_FLAG_EMPTY);
+
+  char cmd [256];
+  while (fgets (cmd, sizeof (cmd), stdin) != NULL) {
+    if (strcmp (cmd, "quit") == 0) {
+      break;
+    }
+
+    jerry_api_value_t ret_val;
+
+    jerry_completion_code_t status = jerry_api_eval (cmd, strlen (cmd),
+                                                     false, false,
+                                                     &ret_val);
+
+    if (status == JERRY_COMPLETION_CODE_OK) {
+      /* 'eval' completed successfully */
+      print_value (&ret_val);
+      jerry_api_release_value (&ret_val);
+    } else {
+      /* evaluated JS code thrown an exception and didn't handle it with try-catch-finally */
+      printf ("Unhandled JS exception occured\n");
+    }
+  }
+
+  jerry_cleanup ();
+
+  return 0;
+}
+```
