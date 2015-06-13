@@ -181,7 +181,8 @@ jerry_api_eval (const char *source_p,
 {
   jerry_api_value_t ret_val;
 
-  jerry_completion_code_t status = jerry_api_eval (str_to_eval, strlen (str_to_eval),
+  jerry_completion_code_t status = jerry_api_eval (str_to_eval,
+                                                   strlen (str_to_eval),
                                                    false, false,
                                                    &ret_val);
 }
