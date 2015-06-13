@@ -106,7 +106,9 @@ print_value (const jerry_api_value_t *value_p)
                                                     0);
       assert (neg_req_sz < 0);
       char *str_buf_p = (char*) malloc (-neg_req_sz);
-      sz = jerry_api_string_to_char_buffer (value_p->v_string, str_buf_p, -neg_req_sz);
+      sz = jerry_api_string_to_char_buffer (value_p->v_string,
+                                            str_buf_p,
+                                            -neg_req_sz);
       assert (sz == -neg_req_sz);
 
       printf ("%s", str_buf_p);
