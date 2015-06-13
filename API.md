@@ -153,7 +153,7 @@ typedef struct jerry_api_value_t
 ### jerry_api_eval
 
 ###### Summary
-Perform JS `eval`
+Perform JS `eval`.
 
 ###### Prototype
 
@@ -191,16 +191,16 @@ jerry_api_eval (const char *source_p,
 ### jerry_api_create_string
 
 ###### Summary
-Create JS string
+Create new JS string.
 
-Upon the JS string becomes unused, it should be released using [[jerry_api_release_string|API#jerry_api_release_string]].
+Upon the JS string becomes unused, all pointers to it should be released using [[jerry_api_release_string|API#jerry_api_release_string]].
 
 ###### Prototype
 
 ```jerry_api_string_t* jerry_api_create_string (const char *v)```
 
  - `v` - value of string to create;
- - returned value is pointer to descriptor of created string.
+ - returned value is pointer to created string.
 
 
 ###### See also
@@ -221,7 +221,7 @@ Upon the JS string becomes unused, it should be released using [[jerry_api_relea
 ### jerry_api_acquire_string
 
 ###### Summary
- Acquire new pointer to the string for usage outside of the engine
+ Acquire new pointer to the string for usage outside of the engine.
  
  The acquired pointer should be released with [[jerry_api_release_string|API#jerry_api_release_string]].
 
@@ -255,7 +255,7 @@ Upon the JS string becomes unused, it should be released using [[jerry_api_relea
 ### jerry_api_release_string
 
 ###### Summary
- Release specified pointer to the string
+ Release specified pointer to the string.
 
 ###### Prototype
 
@@ -278,6 +278,99 @@ Upon the JS string becomes unused, it should be released using [[jerry_api_relea
   ... // usage of str_pointer2_p pointer
 
   jerry_api_release_string (str_pointer2_p);
+}
+```
+<br />
+### jerry_api_create_object
+
+###### Summary
+Create new JS object, like with `new Object()`.
+
+Upon the JS object becomes unused, all pointers to it should be released using [[jerry_api_release_object|API#jerry_api_release_object]].
+
+###### Prototype
+
+```jerry_api_object_t* jerry_api_create_object (const char *v)```
+
+ - `v` - value of object to create;
+ - returned value is pointer to created object.
+
+
+###### See also
+ - [[jerry_api_acquire_object|API#jerry_api_acquire_object]]
+ - [[jerry_api_release_object|API#jerry_api_release_object]]
+
+###### Example
+```
+{
+  jerry_api_object_t *object_p = jerry_api_create_object ("abc");
+
+  ...
+
+  jerry_api_release_object (object_p);
+}
+```
+<br />
+### jerry_api_acquire_object
+
+###### Summary
+ Acquire new pointer to the object for usage outside of the engine.
+ 
+ The acquired pointer should be released with [[jerry_api_release_object|API#jerry_api_release_object]].
+
+###### Prototype
+
+```jerry_api_object_t* jerry_api_acquire_object (jerry_api_object_t *object_p)```
+
+ - `object_p` - pointer to the object;
+ - returned value - new pointer to the object.
+
+###### See also
+ - [[jerry_api_release_object|API#jerry_api_release_object]]
+ - [[jerry_api_create_object|API#jerry_api_create_object]]
+
+###### Example
+```
+{
+  jerry_api_object_t *obj_pointer1_p = jerry_api_create_object ("abc");
+  jerry_api_object_t *obj_pointer2_p = jerry_api_acquire_object (obj_pointer1_p);
+
+  ... // usage of both pointers
+
+  jerry_api_release_object (obj_pointer1_p);
+
+  ... // usage of obj_pointer2_p pointer
+
+  jerry_api_release_object (obj_pointer2_p);
+}
+```
+<br />
+### jerry_api_release_object
+
+###### Summary
+ Release specified pointer to the object.
+
+###### Prototype
+
+```void jerry_api_release_object (jerry_api_object_t *object_p)```
+
+###### See also
+ - [[jerry_api_acquire_object|API#jerry_api_acquire_object]]
+ - [[jerry_api_create_object|API#jerry_api_create_object]]
+
+###### Example
+```
+{
+  jerry_api_object_t *obj_pointer1_p = jerry_api_create_object ("abc");
+  jerry_api_object_t *obj_pointer2_p = jerry_api_acquire_object (obj_pointer1_p);
+
+  ... // usage of both pointers
+
+  jerry_api_release_object (obj_pointer1_p);
+
+  ... // usage of obj_pointer2_p pointer
+
+  jerry_api_release_object (obj_pointer2_p);
 }
 ```
 <br />
