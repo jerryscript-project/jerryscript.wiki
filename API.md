@@ -143,11 +143,11 @@ typedef struct jerry_api_value_t
 ```
 
 ###### See also
- - `jerry_api_string_t`
- - `jerry_api_object_t`
+ - [[jerry_api_string_t|API#jerry_api_string_t]]
+ - [[jerry_api_object_t|API#jerry_api_object_t]]
  - [[jerry_api_eval|API#jerry_api_eval]]
- - `jerry_api_call_function`
- - `jerry_api_construct_object`
+ - [[jerry_api_call_function|API#jerry_api_call_function]]
+ - [[jerry_api_construct_object|API#jerry_api_construct_object]]
 
 <br />
 ### jerry_api_eval
