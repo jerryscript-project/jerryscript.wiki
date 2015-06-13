@@ -7,7 +7,7 @@
   - [x] [Enable Arguments object](https://github.com/Samsung/jerryscript/issues/53)
   - [x] [Support labelled statements](https://github.com/Samsung/jerryscript/issues/52)
   - [ ] [Implement for-in statement](https://github.com/Samsung/jerryscript/issues/51)
-  - [ ] [Support eval](https://github.com/Samsung/jerryscript/issues/48)
+  - [x] [Support eval](https://github.com/Samsung/jerryscript/issues/48)
 
 ### July
 - [ ] Performance optimization of engine
