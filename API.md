@@ -145,11 +145,49 @@ typedef struct jerry_api_value_t
 ###### See also
  - `jerry_api_string_t`
  - `jerry_api_object_t`
- - `jerry_api_eval`
+ - [[jerry_api_eval|API#jerry_api_eval]]
  - `jerry_api_call_function`
  - `jerry_api_construct_object`
 
 <br />
+### jerry_api_eval
+
+###### Summary
+Perform JS `eval`
+
+###### Prototype
+
+```
+jerry_completion_code_t
+jerry_api_eval (const char *source_p,
+                size_t source_size,
+                bool is_direct,
+                bool is_strict,
+                jerry_api_value_t *retval_p);
+```
+
+- `source_p` - source code to evaluate;
+- `source_size` - length of the source code;
+- `is_direct` - whether to perform `eval` in "direct" mode (possible only if `eval` invocation is performed from native function, called from JS);
+- `is_strict` - perform `eval` as it is called from "strict mode" code;
+- `retval_p` - value, returned by `eval` (output parameter).
+
+###### See also
+ - `jerry_api_create_external_function`
+ - [[jerry_api_value_t|API#jerry_api_value_t]]
+
+###### Example
+```
+{
+  jerry_api_value_t ret_val;
+
+  jerry_completion_code_t status = jerry_api_eval (str_to_eval, strlen (str_to_eval),
+                                                   false, false,
+                                                   &ret_val);
+}
+```
+<br />
+
 ###
 
 ###### Summary
