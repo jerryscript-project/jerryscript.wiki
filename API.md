@@ -1,67 +1,73 @@
-### jerry_init
+# jerry_init
 
-###### Summary
+## Summary
 
-Initializes Jerryscript engine, making possible to run JS code and perform operations on JS values. 
+Initializes JerryScript engine, making possible to run JavaScript code and perform operations on JavaScript values.
 
-###### Prototype
+## Prototype
 
-```void jerry_init (jerry_flag_t flags);```
+```
+void jerry_init (jerry_flag_t flags);
+```
 
 `flags` - combination of various engine configuration flags:
- - JERRY_FLAG_MEM_STATS - dump memory statistics;
- - JERRY_FLAG_ENABLE_LOG - enable logging;
- - JERRY_FLAG_SHOW_OPCODES - print compiled byte-code;
- - JERRY_FLAG_EMPTY - no flags, just initialize in default configuration.
 
-###### See also
- - [[jerry_cleanup|API#jerry_cleanup]]
+- `JERRY_FLAG_MEM_STATS` - dump memory statistics;
+- `JERRY_FLAG_ENABLE_LOG` - enable logging;
+- `JERRY_FLAG_SHOW_OPCODES` - print compiled byte-code;
+- `JERRY_FLAG_EMPTY` - no flags, just initialize in default configuration.
 
-###### Example
+## See also
+- [jerry_cleanup](/API#jerry_cleanup)
+
+## Example
+```
+{
+  jerry_init (JERRY_FLAG_ENABLE_LOG);
+
+  // ...
+
+  jerry_cleanup ();
+}
+```
+
+# jerry_cleanup
+
+## Summary
+
+Finish JavaScript engine execution, freeing memory and JavaScript values.
+
+JavaScript values, received from engine, are inaccessible after the cleanup.
+
+## Prototype
 
 ```
- {
-   jerry_init (JERRY_FLAG_ENABLE_LOG);
-
-   // ...
-
-   jerry_cleanup ();
- }
+void jerry_cleanup (void)
 ```
-<br />
-### jerry_cleanup
 
-###### Summary
+## See also
+- [jerry_init](/API#jerry_init)
 
-Finish JS engine execution, freeing memory and JS values.
+# jerry_parse
 
-JS values, received from engine, are inaccessible after the cleanup.
-
-###### Prototype
-
-```void jerry_cleanup (void)```
-
-###### See also
- - [[jerry_init|API#jerry_init]]
-
-<br />
-### jerry_parse
-
-###### Summary
+## Summary
 Parse specified script to execute in Global scope.
 
 Current API doesn't permit replacement or modification of Global scope's code without engine restart,
 so `jerry_parse` could be invoked only once between `jerry_init` and `jerry_cleanup`.
-###### Prototype
 
-```bool jerry_parse (const char* source_p, size_t source_size)```
- - `source_p` - string, containing source code to parse;
- - `source_size` - size of the string, in bytes.
+## Prototype
 
-###### See also
- - [[jerry_run|API#jerry_run]]
+```
+bool jerry_parse (const char* source_p, size_t source_size)
+```
+- `source_p` - string, containing source code to parse;
+- `source_size` - size of the string, in bytes.
 
-###### Example
+## See also
+- [jerry_run](/API#jerry_run)
+
+## Example
 ```
  {
    jerry_init (JERRY_FLAG_ENABLE_LOG);
@@ -74,50 +80,55 @@ so `jerry_parse` could be invoked only once between `jerry_init` and `jerry_clea
    jerry_cleanup ();
  }
 ```
-<br />
-### jerry_run
 
-###### Summary
+# jerry_run
+
+## Summary
 Run Global scope's code.
 
 The code should be previously registered through `jerry_parse`.
 
-###### Prototype
+## Prototype
 
-```jerry_completion_code_t jerry_run (void)```
-
-Returned completion code indicates whether run performed successfully (`JERRY_COMPLETION_CODE_OK`), or an unhandled JS exception occured (`JERRY_COMPLETION_CODE_UNHANDLED_EXCEPTION`).
-###### See also
- - [[jerry_parse|API#jerry_parse]]
-
-###### Example
 ```
- {
-   jerry_init (JERRY_FLAG_ENABLE_LOG);
-
-   char script [] = "print ('Hello, World!');";
-   jerry_parse (script, strlen (script));
-
-   jerry_run ();
-
-   jerry_cleanup ();
- }
+jerry_completion_code_t jerry_run (void)
 ```
-<br />
-### jerry_api_value_t
 
-###### Summary
-The data type represents any JS value that can be sent to / received from the engine.
+Returned completion code indicates whether run performed successfully (`JERRY_COMPLETION_CODE_OK`), or an unhandled JavaScript exception occurred (`JERRY_COMPLETION_CODE_UNHANDLED_EXCEPTION`).
+
+## See also
+- [jerry_parse](/API#jerry_parse)
+
+## Example
+
+```
+{
+  jerry_init (JERRY_FLAG_ENABLE_LOG);
+
+  char script [] = "print ('Hello, World!');";
+  jerry_parse (script, strlen (script));
+
+  jerry_run ();
+
+  jerry_cleanup ();
+}
+```
+
+# jerry_api_value_t
+
+## Summary
+The data type represents any JavaScript value that can be sent to / received from the engine.
 
 Type of value is identified by `jerry_api_value_t::type`, and can be one of the following:
- - `JERRY_API_DATA_TYPE_UNDEFINED` - JS undefined;
- - `JERRY_API_DATA_TYPE_NULL` - JS null;
- - `JERRY_API_DATA_TYPE_BOOLEAN` - boolean;
- - `JERRY_API_DATA_TYPE_FLOAT64` - number;
- - `JERRY_API_DATA_TYPE_STRING` - string;
- - `JERRY_API_DATA_TYPE_OBJECT` - reference to JS object.
 
-###### Structure
+- `JERRY_API_DATA_TYPE_UNDEFINED` - JavaScript undefined;
+- `JERRY_API_DATA_TYPE_NULL` - JavaScript null;
+- `JERRY_API_DATA_TYPE_BOOLEAN` - boolean;
+- `JERRY_API_DATA_TYPE_FLOAT64` - number;
+- `JERRY_API_DATA_TYPE_STRING` - string;
+- `JERRY_API_DATA_TYPE_OBJECT` - reference to JavaScript object.
+
+## Structure
 
 ```
 typedef struct jerry_api_value_t
@@ -135,27 +146,27 @@ typedef struct jerry_api_value_t
 
     union
     {
-      jerry_api_string_t *v_string; /**< pointer to a JS string */
-      jerry_api_object_t *v_object; /**< pointer to a JS object */
+      jerry_api_string_t *v_string; /**< pointer to a JavaScript string */
+      jerry_api_object_t *v_object; /**< pointer to a JavaScript object */
     };
   };
 } jerry_api_value_t;
 ```
 
-###### See also
- - [[jerry_api_string_t|API#jerry_api_string_t]]
- - [[jerry_api_object_t|API#jerry_api_object_t]]
- - [[jerry_api_eval|API#jerry_api_eval]]
- - [[jerry_api_call_function|API#jerry_api_call_function]]
- - [[jerry_api_construct_object|API#jerry_api_construct_object]]
+## See also
+- [jerry_api_string_t](/API#jerry_api_string_t)
+- [jerry_api_object_t](/API#jerry_api_object_t)
+- [jerry_api_eval](/API#jerry_api_eval)
+- [jerry_api_call_function](/API#jerry_api_call_function)
+- [jerry_api_construct_object](/API#jerry_api_construct_object)
 
-<br />
-### jerry_api_eval
 
-###### Summary
-Perform JS `eval`.
+# jerry_api_eval
 
-###### Prototype
+## Summary
+Perform JavaScript `eval`.
+
+## Prototype
 
 ```
 jerry_completion_code_t
@@ -168,15 +179,15 @@ jerry_api_eval (const char *source_p,
 
 - `source_p` - source code to evaluate;
 - `source_size` - length of the source code;
-- `is_direct` - whether to perform `eval` in "direct" mode (possible only if `eval` invocation is performed from native function, called from JS);
+- `is_direct` - whether to perform `eval` in "direct" mode (possible only if `eval` invocation is performed from native function, called from JavaScript);
 - `is_strict` - perform `eval` as it is called from "strict mode" code;
 - `retval_p` - value, returned by `eval` (output parameter).
 
-###### See also
- - `jerry_api_create_external_function`
- - [[jerry_api_value_t|API#jerry_api_value_t]]
+## See also
+- [jerry_api_create_external_function](/API#jerry_api_create_external_function)
+- [jerry_api_value_t](/API#jerry_api_value_t)
 
-###### Example
+## Example
 ```
 {
   jerry_api_value_t ret_val;
@@ -187,27 +198,29 @@ jerry_api_eval (const char *source_p,
                                                    &ret_val);
 }
 ```
-<br />
-### jerry_api_create_string
 
-###### Summary
-Create new JS string.
+# jerry_api_create_string
 
-Upon the JS string becomes unused, all pointers to it should be released using [[jerry_api_release_string|API#jerry_api_release_string]].
+## Summary
+Create new JavaScript string.
 
-###### Prototype
+Upon the JavaScript string becomes unused, all pointers to it should be released using [jerry_api_release_string](/API#jerry_api_release_string).
 
-```jerry_api_string_t* jerry_api_create_string (const char *v)```
+## Prototype
 
- - `v` - value of string to create;
- - returned value is pointer to created string.
+```
+jerry_api_string_t* jerry_api_create_string (const char *v)
+```
+
+- `v` - value of string to create;
+- returned value is pointer to created string.
 
 
-###### See also
- - [[jerry_api_acquire_string|API#jerry_api_acquire_string]]
- - [[jerry_api_release_string|API#jerry_api_release_string]]
+## See also
+- [jerry_api_acquire_string](/API#jerry_api_acquire_string)
+- [jerry_api_release_string](/API#jerry_api_release_string)
 
-###### Example
+## Example
 ```
 {
   jerry_api_string_t *string_p = jerry_api_create_string ("abc");
@@ -217,26 +230,28 @@ Upon the JS string becomes unused, all pointers to it should be released using [
   jerry_api_release_string (string_p);
 }
 ```
-<br />
-### jerry_api_acquire_string
 
-###### Summary
- Acquire new pointer to the string for usage outside of the engine.
- 
- The acquired pointer should be released with [[jerry_api_release_string|API#jerry_api_release_string]].
+# jerry_api_acquire_string
 
-###### Prototype
+## Summary
+Acquire new pointer to the string for usage outside of the engine.
 
-```jerry_api_string_t* jerry_api_acquire_string (jerry_api_string_t *string_p)```
+The acquired pointer should be released with [jerry_api_release_string](/API#jerry_api_release_string).
 
- - `string_p` - pointer to the string;
- - returned value - new pointer to the string.
+## Prototype
 
-###### See also
- - [[jerry_api_release_string|API#jerry_api_release_string]]
- - [[jerry_api_create_string|API#jerry_api_create_string]]
+```
+jerry_api_string_t* jerry_api_acquire_string (jerry_api_string_t *string_p)
+```
 
-###### Example
+- `string_p` - pointer to the string;
+- returned value - new pointer to the string.
+
+## See also
+- [jerry_api_release_string](/API#jerry_api_release_string)
+- [jerry_api_create_string](/API#jerry_api_create_string)
+
+## Example
 ```
 {
   jerry_api_string_t *str_ptr1_p = jerry_api_create_string ("abc");
@@ -251,21 +266,23 @@ Upon the JS string becomes unused, all pointers to it should be released using [
   jerry_api_release_string (str_ptr2_p);
 }
 ```
-<br />
-### jerry_api_release_string
 
-###### Summary
- Release specified pointer to the string.
+# jerry_api_release_string
 
-###### Prototype
+## Summary
+Release specified pointer to the string.
 
-```void jerry_api_release_string (jerry_api_string_t *string_p)```
+## Prototype
 
-###### See also
- - [[jerry_api_acquire_string|API#jerry_api_acquire_string]]
- - [[jerry_api_create_string|API#jerry_api_create_string]]
+```
+void jerry_api_release_string (jerry_api_string_t *string_p)
+```
 
-###### Example
+## See also
+- [jerry_api_acquire_string](/API#jerry_api_acquire_string)
+- [jerry_api_create_string](/API#jerry_api_create_string)
+
+## Example
 ```
 {
   jerry_api_string_t *str_ptr1_p = jerry_api_create_string ("abc");
@@ -280,27 +297,29 @@ Upon the JS string becomes unused, all pointers to it should be released using [
   jerry_api_release_string (str_ptr2_p);
 }
 ```
-<br />
-### jerry_api_create_object
 
-###### Summary
-Create new JS object, like with `new Object()`.
+# jerry_api_create_object
 
-Upon the JS object becomes unused, all pointers to it should be released using [[jerry_api_release_object|API#jerry_api_release_object]].
+## Summary
+Create new JavaScript object, like with `new Object()`.
 
-###### Prototype
+Upon the JavaScript object becomes unused, all pointers to it should be released using [jerry_api_release_object](/API#jerry_api_release_object).
 
-```jerry_api_object_t* jerry_api_create_object (const char *v)```
+## Prototype
 
- - `v` - value of object to create;
- - returned value is pointer to created object.
+```
+jerry_api_object_t* jerry_api_create_object (const char *v)
+```
+
+- `v` - value of object to create;
+- returned value is pointer to created object.
 
 
-###### See also
- - [[jerry_api_acquire_object|API#jerry_api_acquire_object]]
- - [[jerry_api_release_object|API#jerry_api_release_object]]
+## See also
+- [jerry_api_acquire_object](/API#jerry_api_acquire_object)
+- [jerry_api_release_object](/API#jerry_api_release_object)
 
-###### Example
+## Example
 ```
 {
   jerry_api_object_t *object_p = jerry_api_create_object ("abc");
@@ -310,26 +329,28 @@ Upon the JS object becomes unused, all pointers to it should be released using [
   jerry_api_release_object (object_p);
 }
 ```
-<br />
-### jerry_api_acquire_object
 
-###### Summary
- Acquire new pointer to the object for usage outside of the engine.
- 
- The acquired pointer should be released with [[jerry_api_release_object|API#jerry_api_release_object]].
+# jerry_api_acquire_object
 
-###### Prototype
+## Summary
+Acquire new pointer to the object for usage outside of the engine.
 
-```jerry_api_object_t* jerry_api_acquire_object (jerry_api_object_t *object_p)```
+The acquired pointer should be released with [jerry_api_release_object](/API#jerry_api_release_object).
 
- - `object_p` - pointer to the object;
- - returned value - new pointer to the object.
+## Prototype
 
-###### See also
- - [[jerry_api_release_object|API#jerry_api_release_object]]
- - [[jerry_api_create_object|API#jerry_api_create_object]]
+```
+jerry_api_object_t* jerry_api_acquire_object (jerry_api_object_t *object_p)
+```
 
-###### Example
+- `object_p` - pointer to the object;
+- returned value - new pointer to the object.
+
+## See also
+- [jerry_api_release_object](/API#jerry_api_release_object)
+- [jerry_api_create_object](/API#jerry_api_create_object)
+
+## Example
 ```
 {
   jerry_api_object_t *obj_ptr1_p = jerry_api_create_object ("abc");
@@ -344,21 +365,23 @@ Upon the JS object becomes unused, all pointers to it should be released using [
   jerry_api_release_object (obj_ptr2_p);
 }
 ```
-<br />
-### jerry_api_release_object
 
-###### Summary
- Release specified pointer to the object.
+# jerry_api_release_object
 
-###### Prototype
+## Summary
+Release specified pointer to the object.
 
-```void jerry_api_release_object (jerry_api_object_t *object_p)```
+## Prototype
 
-###### See also
- - [[jerry_api_acquire_object|API#jerry_api_acquire_object]]
- - [[jerry_api_create_object|API#jerry_api_create_object]]
+```
+void jerry_api_release_object (jerry_api_object_t *object_p)
+```
 
-###### Example
+## See also
+- [jerry_api_acquire_object](/API#jerry_api_acquire_object)
+- [jerry_api_create_object](/API#jerry_api_create_object)
+
+## Example
 ```
 {
   jerry_api_object_t *obj_ptr1_p = jerry_api_create_object ("abc");
@@ -373,25 +396,27 @@ Upon the JS object becomes unused, all pointers to it should be released using [
   jerry_api_release_object (obj_ptr2_p);
 }
 ```
-<br />
-### jerry_api_is_function
 
-###### Summary
- Check whether the specified object is a function object.
+# jerry_api_is_function
 
-###### Prototype
+## Summary
+Check whether the specified object is a function object.
 
-```bool jerry_api_is_function (const jerry_api_object_t* object_p)```
+## Prototype
 
- - `object_p` - object to check;
- - returned value - just boolean, indicating whether the specified object can be called as function.
+```
+bool jerry_api_is_function (const jerry_api_object_t* object_p)
+```
 
-###### See also
- - [[jerry_api_value_t|API#jerry_api_value_t]]
- - [[jerry_api_is_constructor|API#jerry_api_is_constructor]]
- - [[jerry_api_call_function|API#jerry_api_call_function]]
+- `object_p` - object to check;
+- returned value - just boolean, indicating whether the specified object can be called as function.
 
-###### Example
+## See also
+- [jerry_api_value_t](/API#jerry_api_value_t)
+- [jerry_api_is_constructor](/API#jerry_api_is_constructor)
+- [jerry_api_call_function](/API#jerry_api_call_function)
+
+## Example
 ```
 {
   jerry_api_value_t val;
@@ -405,25 +430,27 @@ Upon the JS object becomes unused, all pointers to it should be released using [
   }
 }
 ```
-<br />
-### jerry_api_is_constructor
 
-###### Summary
- Check whether the specified object is a constructor function object.
+# jerry_api_is_constructor
 
-###### Prototype
+## Summary
+Check whether the specified object is a constructor function object.
 
-```bool jerry_api_is_constructor (const jerry_api_object_t* object_p)```
+## Prototype
 
- - `object_p` - object to check;
- - returned value - just boolean, indicating whether the specified object can be called as constructor.
+```
+bool jerry_api_is_constructor (const jerry_api_object_t* object_p)
+```
 
-###### See also
- - [[jerry_api_value_t|API#jerry_api_value_t]]
- - [[jerry_api_is_function|API#jerry_api_is_function]]
- - [[jerry_api_construct_object|API#jerry_api_construct_object]]
+- `object_p` - object to check;
+- returned value - just boolean, indicating whether the specified object can be called as constructor.
 
-###### Example
+## See also
+- [jerry_api_value_t](/API#jerry_api_value_t)
+- [jerry_api_is_function](/API#jerry_api_is_function)
+- [jerry_api_construct_object](/API#jerry_api_construct_object)
+
+## Example
 ```
 {
   jerry_api_value_t val;
@@ -437,13 +464,13 @@ Upon the JS object becomes unused, all pointers to it should be released using [
   }
 }
 ```
-<br />
-### jerry_api_call_function
 
-###### Summary
+# jerry_api_call_function
+
+## Summary
 Call function object.
 
-###### Prototype
+## Prototype
 
 ```
 bool
@@ -454,21 +481,21 @@ jerry_api_call_function (jerry_api_object_t *function_object_p,
                          uint16_t args_count)
 ```
 
- - `function_object_p` - the function object to call;
- - `this_arg_p` - object to use as 'this' during the invocation, or NULL - to set the Global object as 'this';
- - `retval_p` - function's return value (output parameter);
- - `args_p`, `args_count` - array of arguments and number of them;
- - returned value - true, if call was performed successfully, i.e.:
-   - specified object is a function object (see also jerry_api_is_function);
-   - no unhandled exceptions were thrown in connection with the call.
+- `function_object_p` - the function object to call;
+- `this_arg_p` - object to use as 'this' during the invocation, or NULL - to set the Global object as 'this';
+- `retval_p` - function's return value (output parameter);
+- `args_p`, `args_count` - array of arguments and number of them;
+- returned value - true, if call was performed successfully, i.e.:
+  - specified object is a function object (see also jerry_api_is_function);
+  - no unhandled exceptions were thrown in connection with the call.
 
- If call was performed successfully, returned value should be freed with [[jerry_api_release_value|API#jerry_api_release_value]] just when it becomes unnecessary.
+ If call was performed successfully, returned value should be freed with [jerry_api_release_value](/API#jerry_api_release_value) just when it becomes unnecessary.
 
-###### See also
- - [[jerry_api_is_function|API#jerry_api_is_function]]
- - [[jerry_api_value_t|API#jerry_api_value_t]]
+## See also
+- [jerry_api_is_function](/API#jerry_api_is_function)
+- [jerry_api_value_t](/API#jerry_api_value_t)
 
-###### Example
+## Example
 ```
 {
   jerry_api_value_t val;
@@ -494,4 +521,3 @@ jerry_api_call_function (jerry_api_object_t *function_object_p,
   }
 }
 ```
-<br />
