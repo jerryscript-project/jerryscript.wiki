@@ -62,7 +62,8 @@ main (int argc, char *argv[]) {
       print_value (&ret_val);
       jerry_api_release_value (&ret_val);
     } else {
-      /* evaluated JS code thrown an exception and didn't handle it with try-catch-finally */
+      /* evaluated JS code thrown an exception
+       * and didn't handle it with try-catch-finally */
       printf ("Unhandled JS exception occured\n");
     }
 
