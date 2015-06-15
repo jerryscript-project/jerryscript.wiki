@@ -5,6 +5,7 @@
 ## About
 - [Releases](Releases)
 - [Roadmap](Roadmap)
+- [Governance](Governance)
 - [License](License)
 
 ## Development
