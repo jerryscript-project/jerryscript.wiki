@@ -6,7 +6,7 @@
   - [x] [Support escape sequences](https://github.com/Samsung/jerryscript/issues/50)
   - [x] [Enable Arguments object](https://github.com/Samsung/jerryscript/issues/53)
   - [x] [Support labelled statements](https://github.com/Samsung/jerryscript/issues/52)
-  - [ ] [Implement for-in statement](https://github.com/Samsung/jerryscript/issues/51)
+  - [x] [Implement for-in statement](https://github.com/Samsung/jerryscript/issues/51)
   - [x] [Support eval](https://github.com/Samsung/jerryscript/issues/48)
 
 ### July
