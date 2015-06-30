@@ -1,10 +1,10 @@
 **[Home](Home)**
 
 **About**
-- [Releases](Releases)
 - [Roadmap](Roadmap)
-- [Governance](Governance)
 - [License](License)
+- [Governance](Governance)
+- [Releases](Releases)
 
 **Development**
 - [Checklist for Code Review](Checklist-for-Code-Review)
