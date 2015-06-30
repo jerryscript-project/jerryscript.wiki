@@ -12,4 +12,5 @@
 - [Checklist for Code Review](Checklist-for-Code-Review)
 - [Approval Path for PR](Approval-Path-for-PR)
 - [Certificate of Origin](Developer's-Certificate-of-Origin)
-- [Ideas for Improvement](Ideas-for-Improvement)
+- [Development process](Development-Process)
+- [Community Guidelines](Community-Guidelines)
