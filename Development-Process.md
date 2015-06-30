@@ -9,7 +9,7 @@ If you have a question about JerryScript code, have trouble any documentation, w
 **There are several labels on the Issue. Please choose proper labels on the purpose.**
 * **bug**
 * **enhancement** : feature enhancement proposal
-* **feature request(proposal)** : new feature proposal
+* **feature request** : new feature proposal
 * **project announcement** : general announcement on the project such as new release, new Maintainer/Reviewer and so on
 * **question** : any questions on the project
 * **discussion**
@@ -20,9 +20,9 @@ and so on.
 
 The JerryScript Project development process is marked by the following highlights:
 * The feature development process starts with an author discussing a proposed feature with the Maintainers and Reviewers
-  - Open the issue with label 'new feature request(proposal)'
+  - Open the issue with label 'feature request'
 * The Maintainers and Reviewers evaluate the idea, give feedback, and finally approve or reject the proposal.
-* The author shares the proposal with the community via **_Github issues with 'new feature request' label_**
+* The author shares the proposal with the community via **_Github issues with 'feature request' label_**
 * The community provides feedback which can be used by the author to modify their proposal and share it with the community again.
 * The above steps are repeated until the community reaches a consensus according to the [Community Guidelines](Community-Guidelines).
 * After a consensus is reached, the author proceeds with the implementation and testing of the feature.
