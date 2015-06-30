@@ -1,6 +1,6 @@
 1. Developer should create/update PR to a given issue or enhancement
 2. If Developer works in a team, then peer-review by a colleague developer should be performed
-3. If peer-review was OK, then Developer should summon the component's maintainer (i.e. [Maintainers](Maintainers))
+3. If peer-review was OK, then Developer should summon the component's maintainer
 4. Maintainer should check the code:
   - `make precommit` testing is OK (performed automatically)
   - No minor issues (unified implementation style, comments, etc.)
