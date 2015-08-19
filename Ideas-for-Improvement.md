@@ -27,3 +27,5 @@ Buffer management example:
   use simple arrays, less fields
 
 - Reference counting is costly, and frequent operation, but freeing unreferenced objects is rare
+
+- Move UTF8 to CESU8 string representation
