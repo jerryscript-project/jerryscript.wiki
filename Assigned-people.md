@@ -1,5 +1,5 @@
 #### Maintainers
-* ruben-ayrapetyan (VM)
+* ruben-ayrapetyan (core, VM)
 * sand1k (parser)
 * galpeter (built-in)
 * zherczeg (Steering Committee)
