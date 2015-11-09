@@ -1,11 +1,11 @@
 * [Project Roles](#project-roles)
-  - Contributor
-  - Committer
-  - Maintainer
-  - Steering Committee
-  - Selection of Committers and Maintainers
-  - Revocation of Committers/Maintainers status
-* Decision Making Process
+  - [Contributor](#contributor)
+  - [Committer](#committer)
+  - [Maintainer](#maintainer)
+  - [Steering Committee]
+  - [Selection of Committers and Maintainers](#selection-of-committers-and-maintainers)
+  - [Revocation of Committers/Maintainers status](#revocation-of-committersmaintainers-status)
+* [Decision Making Process](#decision-making-process)
 
 ## Project Roles
 
