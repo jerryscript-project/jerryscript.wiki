@@ -7,4 +7,3 @@
 * lemmaa (Steering Committee, Project main contact)
 
 #### Committers
-*
