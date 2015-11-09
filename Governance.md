@@ -1,4 +1,4 @@
-* Project Roles[#project-roles]
+* [Project Roles](#project-roles)
   - Contributor
   - Committer
   - Maintainer
