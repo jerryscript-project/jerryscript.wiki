@@ -2,9 +2,9 @@
   - [Contributor](#contributor)
   - [Committer](#committer)
   - [Maintainer](#maintainer)
-  - [Steering Committee]
   - [Selection of Committers and Maintainers](#selection-of-committers-and-maintainers)
   - [Revocation of Committers/Maintainers status](#revocation-of-committersmaintainers-status)
+  - [Steering Committee](#steering-committee
 * [Decision Making Process](#decision-making-process)
 
 ## Project Roles
@@ -63,8 +63,8 @@ _Steering Committee_ oversees and guides the progress of JerryScript project.
 
 The Steering Committee have the following responsibilities:
 * responsibility to oversee the health of the project community.
-* responsibility to sets the goals and roadmap for the project.
 * responsibility to oversee and facilitate the development of the JerryScript source code under the governance rules of the JerryScript Open Source project.
+* responsibility to sets the goals and roadmap for the project.
 * responsibility to guide and direct the development towards goals.
 
 ## Decision Making Process
