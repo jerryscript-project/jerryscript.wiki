@@ -27,7 +27,7 @@ Contributors are granted the following rights and responsibilities:
 * Responsibility to provide constructive advice whenever participating in discussions and in the review of contributions.
 
 #### Committer
-A_Committer_ is a Contributor who is also responsible for the maintenance of JerryScript source code. 
+A _Committer_ is a Contributor who is also responsible for the maintenance of JerryScript source code. 
 
 Committers have the following rights and responsibilities, in addition to those listed for Contributors:
 * Right to set goals for the short and medium terms for the project being maintained, alongside the Maintainer.
@@ -40,14 +40,11 @@ Committers have the following rights and responsibilities, in addition to those 
 * Responsibility to participate in the quality verification and release process, when those happen.
 
 #### Maintainer
-A_Maintainer_ is a Contributor who is also responsible for knowing, directing and anticipating the needs of a given JerryScript source code. 
+A _Maintainer_ is a Contributor who is also responsible for knowing, directing and anticipating the needs of a given JerryScript source code. 
 
 Maintainers have the following rights and responsibilities, in addition to those listed for Contributors and Committers:
-* right to set the overall organization of the source code of the project
+* right to set the overall organization of the source code of the project.
 * right to participate in the decision-making of the project, in conjunction with the Committers.
-* responsibility to oversee and facilitate the development of the JerryScript source code under the governance rules of the JerryScript Open Source project.
-* responsibility to guide and direct the development towards goals.
-* responsibility to sets the goals and roadmap for the project
 
 #### Selection of Committers and Maintainers
 
@@ -60,6 +57,15 @@ The selection process should be achieved by consensus of the Contributors active
 #### Revocation of Committers/Maintainers Status
 
 A Maintainer or a Committer who intentionally abused his review privilege may have it temporarily suspended on the request of other Committers or Maintainers. Committers and Maintainers not including the person under consideration should discuss on the revocation of the person. If consensus cannot be reached, Maintainers will make the decision by voting.
+
+#### Steering Committee
+_Steering Committee_ oversees and guides the progress of JerryScript project.
+
+The Steering Committee have the following responsibilities:
+* responsibility to oversee the health of the project community.
+* responsibility to sets the goals and roadmap for the project.
+* responsibility to oversee and facilitate the development of the JerryScript source code under the governance rules of the JerryScript Open Source project.
+* responsibility to guide and direct the development towards goals.
 
 ## Decision Making Process
 
