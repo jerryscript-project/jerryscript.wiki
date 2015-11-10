@@ -3,6 +3,8 @@
 * [Approval Path for PR(Pull Request)](#approval-path-for-prpull-request)
 * [Tips on GitHub Issues](#tips-on-github-issues)
 
+*** 
+
 It is the responsibility of JerryScript Maintainers and Reviewers to decide whether submitted code should be integrated into the master branch, returned for revision, or rejected.
 
 Individual developers maintain a local copy of the JerryScript codebase using the git revision control system. Git ensures that all participants are working with a common and up-to-date code base at all times. Each developer works to develop, debug, build, and validate their own code against the current codebase, so that when the time comes to integrate into the master branch of the project, their changes apply cleanly and with a minimum amount of merging effort.
