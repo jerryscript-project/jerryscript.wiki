@@ -7,6 +7,8 @@
   - [Steering Committee](#steering-committee)
 * [Decision Making Process](#decision-making-process)
 
+***
+
 ## Project Roles
 
 The JerryScript project recognizes the following formal roles: Contributor, Committer, and Maintainer.
