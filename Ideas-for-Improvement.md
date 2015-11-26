@@ -1,5 +1,5 @@
 - Implement long/setjmp based exception handling -> coding without error checking
-
+```
 Example:
   a = get_property(); // Gives back a valid pointer, or never returns (an exception is thrown instead)
 
@@ -14,7 +14,7 @@ Buffer management example:
   pb1 = releaseRawPointer(b1);
   pb2 = releaseRawPointer(b2);
   pb3 = releaseRawPointer(b3);
-
+```
 - Switch based interpreter (function calls saves registers -> unnecessary)
 
 - Keep a few freed number values for faster number allocation (for math heavy tests)
