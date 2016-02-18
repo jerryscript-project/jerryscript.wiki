@@ -8,3 +8,4 @@
 * lemmaa (Steering Committee, Project main contact)
 
 #### Committers
+* bzsolt (core, porting)
