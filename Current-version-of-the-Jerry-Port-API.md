@@ -20,7 +20,7 @@ void jerry_port_fatal (jerry_fatal_code_t code);
 
 # I/O
 
-These should be the only I/O functions jerry calls. All calls to putchar, vfprintf, and putchar should be rewritten to one of these, depending on what jerry wants to print.
+These should be the only I/O functions jerry calls. All calls to `printf`, `vfprintf`, and `putchar` should be rewritten to one of these, depending on what jerry wants to print.
 
 ```c
 /**
