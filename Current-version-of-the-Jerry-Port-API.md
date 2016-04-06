@@ -26,8 +26,28 @@ typedef enum
 void jerry_port_log (int level, const char *fmt, ...);
 
 /**
- * TODO: Date functions
+ * Jerry time zone structure
  */
+struct
+{
+  int time_zone_offset; /* minutes from west */
+  int time_zone_daylight_saving_time; /* daylight saving time */
+} jerry_time_zone_t;
+
+/**
+ * Get timezone and daylight saving data
+ *
+ * @return true  - if success
+ *         false - otherwise
+ */
+bool jerry_port_get_time_zone (jerry_time_zone_t *);
+
+/**
+ * Get system time
+ *
+ * @return milliseconds since Unix epoch
+ */
+unsigned long int jerry_port_get_current_time ();
 
 /**
  * TODO: Jerry context functions
