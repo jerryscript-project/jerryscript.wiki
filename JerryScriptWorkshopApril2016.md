@@ -24,3 +24,23 @@ JerryScript/IoT.js Q&A (All)|
 Free discussion (All)|
 Wrap-up (All)|
 
+**List of attendees:**
+
+Name | Company
+------------ | -------------
+Paul Cooper | Intel
+Zidong Jiang | Intel
+Rob Moran | ARM
+Hugo Vincent | ARM
+Stephen Kyle | ARM
+Francois Baldassari | Pebble
+Heiko Berhens | Pebble
+Evgeny Gavrin | Samsung SRR
+Sergey Sobko | Samsung SRR
+Alexey Kanatov | Samsung SRR
+Sung-Jae Lee | Samsung HQ
+Min-Jung Kim | Samsung HQ
+Akos Kiss | Samsung SRUK
+Zoltan Herczeg | Samsung SRUK
+Gurj Bahia | Samsung SRUK
+Tilmann Scheller | Samsung SRUK
