@@ -49,6 +49,7 @@ Min-Jung Kim | Samsung HQ
 Akos Kiss | Samsung SRUK
 Zoltan Herczeg | Samsung SRUK
 Peter Gal | Samsung SRUK
+Laszlo Lango | Samsung SRUK
 Gurj Bahia | Samsung SRUK
 Tilmann Scheller | Samsung SRUK
 Ziran Sun | Samsung SRUK
