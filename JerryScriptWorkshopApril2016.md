@@ -13,17 +13,23 @@ United Kingdom
 The workshop will start at 9AM and end at 6PM.  
 Please send an email to t.scheller@samsung.com if you're interested in attending.  
 
-Tentative schedule: |
---------------------|
-Greetings & Opening (Samsung - SRUK)|
-Introductions (All)|
-JerryScript status update (Samsung - SRUK)|
-IoT.js status update (Samsung - HQ)|
-Roadmap for JerryScript/IoT.js (Samsung - SRUK)|
-JerryScript/IoT.js Q&A (All)|
-Free discussion (All)|
-Wrap-up (All)|
+**Schedule:**  
 
+ | April 26|
+--------------------|--------------------|
+09:00 | Greetings & Opening (Samsung - SRUK)|
+09:15 | Introductions (All)|
+10:30 | _Break_|
+11:00 | JerryScript Status Update (Samsung - SRUK)|
+12:00 | IoT.js Status Update (Samsung - HQ)|
+12:30 | _Lunch_|
+13:30 | JerryScript Internals (Samsung - SRUK)|
+14:15 | Roadmap for JerryScript/IoT.js (Samsung - SRUK)|
+15:00 | _Break_|
+15:30 | JerryScript/IoT.js Q&A + Free Discussion (All)|
+17:00 | Wrap-up (All)|
+18:00 | _Welcome Dinner_|
+  
 **List of attendees:**
 
 Name | Company
