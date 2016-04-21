@@ -35,6 +35,7 @@ Please send an email to t.scheller@samsung.com if you're interested in attending
 Name | Company
 ------------ | -------------
 Paul Cooper | Intel
+Sergio Martinez Rodriguez | Intel
 Zidong Jiang | Intel
 Rob Moran | ARM
 Hugo Vincent | ARM
