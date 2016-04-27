@@ -1,6 +1,6 @@
 # JerryScript Wiki
 
-## [Upcoming JerryScript workshop](JerryScriptWorkshopApril2016)  
+## [JerryScript workshop April 2016](JerryScriptWorkshopApril2016)  
 
 ## Getting Started
 
