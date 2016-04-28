@@ -18,14 +18,14 @@ The workshop will start at 9AM and end at 6PM.
 
  | April 26|
 --------------------|--------------------|
-09:00 | Greetings & Opening (Samsung - SRUK)|
-09:15 | Introductions (All)|
+09:00 | Greetings & Opening (Samsung - SRUK) [Slides](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/jerryscript-workshop-welcome.pdf)|
+09:15 | Introductions (All) [Slides Pebble](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/1604JerryScriptIntroPebble.pdf), [Slides Intel](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/intel-jerryscript-and-iotjs-info.pdf)|
 10:30 | _Break_|
-11:00 | JerryScript Status Update (Samsung - SRUK)|
-12:00 | IoT.js Status Update (Samsung - HQ)|
+11:00 | JerryScript Status Update (Samsung - SRUK) [Slides](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/JerryProgressReport.pdf)|
+12:00 | IoT.js Status Update (Samsung - HQ) [Slides](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/IoT.js-20160425-rev2.pdf)|
 12:30 | _Lunch_|
-13:30 | JerryScript Internals (Samsung - SRUK)|
-14:15 | Roadmap for JerryScript/IoT.js (Samsung - SRUK)|
+13:30 | JerryScript Internals (Samsung - SRUK) [Slides](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/JerryInternals.pdf)|
+14:15 | Roadmap for JerryScript/IoT.js (Samsung - SRUK) [Slides](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/jerryscript-workshop-roadmap.pdf)|
 15:00 | _Break_|
 15:30 | JerryScript/IoT.js Q&A + Free Discussion (All)|
 17:00 | Wrap-up (All)|
