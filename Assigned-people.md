@@ -6,6 +6,7 @@
 * zherczeg (Steering Committee)
 * egavrin (Steering Committee)
 * lemmaa (Steering Committee, Project main contact)
+* akiss77 (jerry-libm, jerry-libc, porting, build system)
 
 #### Committers
 * bzsolt (core, porting)
