@@ -1,4 +1,4 @@
-[Workshop summary](JerryScriptWorkshopApril2016Summary)
+### [Workshop summary](JerryScriptWorkshopApril2016Summary)
 
 The first JerryScript/IoT.js workshop will take place on Tuesday **26th of April 2016**.
 
