@@ -32,7 +32,7 @@ The workshop will start at 9AM and end at 6PM.
 18:00 | _Welcome Dinner_|
   
 **Group photo:**  
-![JerryScript Workshop April 2016 Group Photo](http://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/jerryscript-workshop-april-2016-group-photo.jpg)  
+![JerryScript Workshop April 2016 Group Photo](http://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/jerryscript-workshop-april-2016-group-photo.jpg)
 **List of attendees:**
 
 Name | Company
