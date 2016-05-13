@@ -44,7 +44,7 @@ Rob Moran | ARM
 Hugo Vincent | ARM
 Stephen Kyle | ARM
 Francois Baldassari | Pebble
-Heiko Berhens | Pebble
+Heiko Behrens | Pebble
 Evgeny Gavrin | Samsung SRR
 Sung-Jae Lee | Samsung HQ
 Min-Jung Kim | Samsung HQ
