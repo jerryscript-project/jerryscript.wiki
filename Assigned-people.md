@@ -7,6 +7,7 @@
 * egavrin (Steering Committee)
 * lemmaa (Steering Committee, Project main contact)
 * akiss77 (jerry-libm, jerry-libc, porting, build system)
+* dbatyai (memory allocator)
 
 #### Committers
 * bzsolt (core, porting)
