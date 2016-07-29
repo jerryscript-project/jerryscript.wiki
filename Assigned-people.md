@@ -8,6 +8,7 @@
 * lemmaa (Steering Committee, Project main contact)
 * akiss77 (jerry-libm, jerry-libc, porting, build system)
 * dbatyai (memory allocator)
+* somang-park (steering Committee, Community Strategy Director)
 
 #### Committers
 * bzsolt (core, porting)
