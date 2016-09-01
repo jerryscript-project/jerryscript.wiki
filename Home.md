@@ -4,14 +4,13 @@
 
 ## Getting Started
 
-## About
-- [Releases](Releases)
-- [Roadmap](Roadmap)
-- [Governance](Governance)
+**About**
 - [License](License)
+- [Governance](Governance)
+- [Releases](Releases)
 
-## Development
-- [Checklist for Code Review](Checklist-for-Code-Review)
-- [Certificate of Origin](Developer's-Certificate-of-Origin)
-- [Development process](Development-Process)
+**Development**
+- [Certificate of Origin](JerryScript-Developer's-Certificate-of-Origin)
+- [Development Process](Development-Process)
 - [Community Guidelines](Community-Guidelines)
+- [Patch Submission Process](Patch-Submission-Process)
