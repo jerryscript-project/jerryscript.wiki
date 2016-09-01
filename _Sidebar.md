@@ -8,5 +8,6 @@
 
 **Development**
 - [Certificate of Origin](JerryScript-Developer's-Certificate-of-Origin)
-- [Development process](Development-Process)
+- [Development Process](Development-Process)
 - [Community Guidelines](Community-Guidelines)
+- [Patch Submission Process](Patch-Submission-Process)
