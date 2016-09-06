@@ -8,5 +8,7 @@
 * lemmaa (Steering Committee)
 * akiss77 (jerry-libm, jerry-libc, porting, build system, macOS port)
 * dbatyai (memory allocator)
-* somang-park (steering Committee, Community Strategy Director)
+* somang-park (Steering Committee, Community Strategy Director)
+
+#### Committers
 * bzsolt (core, porting)
