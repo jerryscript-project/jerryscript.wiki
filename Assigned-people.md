@@ -10,6 +10,7 @@
 * dbatyai (memory allocator)
 * somang-park (Steering Committee, Community Strategy Director)
 * tilmannOSG (Steering Committee)
+* yichoi (Steering Committee, Project main contact)
 
 #### Committers
 * bzsolt (core, porting)
