@@ -11,3 +11,4 @@
 #### Committers
 * bzsolt (core, porting)
 * robertsipka
+* jiangzidong
