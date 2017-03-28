@@ -12,3 +12,4 @@
 * bzsolt (core, porting)
 * robertsipka
 * jiangzidong
+* janjongboom (mbed OS port)
