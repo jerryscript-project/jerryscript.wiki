@@ -2,7 +2,7 @@
 * galpeter (built-in object)
 * LaszloLango (built-in object)
 * zherczeg (Steering Committee)
-* akiss77 (jerry-libm, jerry-libc, porting, build system, macOS port)
+* akosthekiss (jerry-libm, jerry-libc, porting, build system, macOS port)
 * dbatyai (memory allocator)
 * tilmannOSG (Steering Committee)
 * somang-park (Steering Committee, Community Strategy Director)
