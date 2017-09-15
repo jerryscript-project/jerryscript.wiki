@@ -16,8 +16,8 @@ The workshop will start at 9AM and end at 6PM.
 
 **Schedule:**  
 
- | April 26|
---------------------|--------------------|
+ April 26 | Program
+--------------------|--------------------
 09:00 | Greetings & Opening (Samsung - SRUK) [Slides](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/jerryscript-workshop-welcome.pdf)|
 09:15 | Introductions (All) [Slides Pebble](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/1604JerryScriptIntroPebble.pdf), [Slides Intel OTC](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/intel-jerryscript-and-iotjs-info.pdf), [Slides Intel](https://github.com/Samsung/jerryscript/raw/gh-pages/slides/jerryscript-workshop-april-2016/intel-contributions.pdf)|
 10:30 | _Break_|
