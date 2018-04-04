@@ -1,16 +1,16 @@
 #### Maintainers
-* galpeter (built-in object)
-* LaszloLango (built-in object)
+* galpeter (jerry-core, porting, build system tools)
+* LaszloLango (jerry-core, porting, build system tools)
 * zherczeg (Steering Committee)
 * akosthekiss (jerry-libm, jerry-libc, porting, build system, macOS port)
 * dbatyai (memory allocator)
 * tilmannOSG (Steering Committee)
 * somang-park (Steering Committee, Community Strategy Director)
 * yichoi (Steering Committee, Project main contact)
+* robertsipka (jerry-core, porting, build system tools)
 
 #### Committers
 * bzsolt (core, porting)
-* robertsipka
 * jiangzidong
 * janjongboom (mbed OS port)
 * glistening
