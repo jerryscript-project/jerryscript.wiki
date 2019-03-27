@@ -8,10 +8,10 @@
 * somang-park (Steering Committee, Community Strategy Director)
 * yichoi (Steering Committee, Project main contact)
 * robertsipka (jerry-core, porting, build system tools)
+* rerobika (ES2015)
 
 #### Committers
 * bzsolt (core, porting)
 * jiangzidong
 * janjongboom (mbed OS port)
 * glistening
-* rerobika
