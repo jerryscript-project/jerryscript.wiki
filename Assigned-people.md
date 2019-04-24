@@ -5,13 +5,11 @@
 * akosthekiss (jerry-libm, jerry-libc, porting, build system, macOS port)
 * dbatyai (memory allocator)
 * tilmannOSG (Steering Committee)
-* somang-park (Steering Committee, Community Strategy Director)
 * yichoi (Steering Committee, Project main contact)
 * robertsipka (jerry-core, porting, build system tools)
 * rerobika (ES2015)
 
 #### Committers
 * bzsolt (core, porting)
-* jiangzidong
 * janjongboom (mbed OS port)
-* glistening
+
