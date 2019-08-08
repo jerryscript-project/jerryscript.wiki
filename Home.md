@@ -17,7 +17,7 @@
 - [Patch Submission Process](Patch-Submission-Process)
 
 **Documentation**
-- [Getting Started](https://github.com/Samsung/jerryscript/blob/master/docs/01.GETTING-STARTED.md)
+- [Getting Started](https://github.com/Samsung/jerryscript/blob/master/docs/00.GETTING-STARTED.md)
 - [API Reference](https://github.com/Samsung/jerryscript/blob/master/docs/02.API-REFERENCE.md)
 - [API Example](https://github.com/Samsung/jerryscript/blob/master/docs/03.API-EXAMPLE.md)
 - [Engine Internals](https://github.com/Samsung/jerryscript/blob/master/docs/04.INTERNALS.md)
