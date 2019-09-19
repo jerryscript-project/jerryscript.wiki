@@ -4,6 +4,7 @@
 - [License](License)
 - [Governance](Governance)
 - [Releases](https://github.com/jerryscript-project/jerryscript/releases)
+- [Feature Roadmap](Feature-Roadmap)
 
 **Development**
 - [Certificate of Origin](JerryScript-Developer's-Certificate-of-Origin)
