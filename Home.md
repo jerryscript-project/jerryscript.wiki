@@ -8,7 +8,7 @@
 **About**
 - [License](License)
 - [Governance](Governance)
-- [Releases](Releases)
+- [Releases](https://github.com/jerryscript-project/jerryscript/releases)
 
 **Development**
 - [Certificate of Origin](JerryScript-Developer's-Certificate-of-Origin)
