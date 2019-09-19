@@ -3,7 +3,8 @@
 **About**
 - [License](License)
 - [Governance](Governance)
-- [Releases](Releases)
+- [Releases](https://github.com/jerryscript-project/jerryscript/releases)
+- [Feature Roadmap](Feature-Roadmap)
 
 **Development**
 - [Certificate of Origin](JerryScript-Developer's-Certificate-of-Origin)
@@ -12,8 +13,8 @@
 - [Patch Submission Process](Patch-Submission-Process)
 
 **Documentation**
-- [Getting Started](https://github.com/Samsung/jerryscript/blob/master/docs/01.GETTING-STARTED.md)
-- [API Reference](https://github.com/Samsung/jerryscript/blob/master/docs/02.API-REFERENCE.md)
-- [API Example](https://github.com/Samsung/jerryscript/blob/master/docs/03.API-EXAMPLE.md)
-- [Engine Internals](https://github.com/Samsung/jerryscript/blob/master/docs/04.INTERNALS.md)
-- [Port API](https://github.com/Samsung/jerryscript/blob/master/docs/05.PORT-API.md)
+- [Getting Started](https://github.com/jerryscript-project/jerryscript/blob/master/docs/00.GETTING-STARTED.md)
+- [API Reference](https://github.com/jerryscript-project/jerryscript/blob/master/docs/02.API-REFERENCE.md)
+- [API Example](https://github.com/jerryscript-project/jerryscript/blob/master/docs/03.API-EXAMPLE.md)
+- [Engine Internals](https://github.com/jerryscript-project/jerryscript/blob/master/docs/04.INTERNALS.md)
+- [Port API](https://github.com/jerryscript-project/jerryscript/blob/master/docs/05.PORT-API.md)
