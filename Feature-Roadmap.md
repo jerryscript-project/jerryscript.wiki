@@ -1,5 +1,3 @@
-# Feature Roadmap
-
 A list of major features planned for the (hopefully near) future. To be revised from time to time.
 
 (Note: these are the tasks that are seen further down the road, but deadlines when to get there are intentionally not set.)
