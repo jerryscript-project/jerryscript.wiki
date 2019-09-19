@@ -1,10 +1,5 @@
 # JerryScript Wiki
 
-## [JerryScript workshop September 2017](JerryScriptWorkshopSeptember2017)
-## [JerryScript workshop April 2016](JerryScriptWorkshopApril2016)  
-
-## Getting Started
-
 **About**
 - [License](License)
 - [Governance](Governance)
@@ -22,3 +17,7 @@
 - [API Example](https://github.com/jerryscript-project/jerryscript/blob/master/docs/03.API-EXAMPLE.md)
 - [Engine Internals](https://github.com/jerryscript-project/jerryscript/blob/master/docs/04.INTERNALS.md)
 - [Port API](https://github.com/jerryscript-project/jerryscript/blob/master/docs/05.PORT-API.md)
+
+**Workshops**
+- [JerryScript workshop September 2017](JerryScriptWorkshopSeptember2017)
+- [JerryScript workshop April 2016](JerryScriptWorkshopApril2016)  
