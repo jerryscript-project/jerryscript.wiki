@@ -12,4 +12,6 @@
 #### Committers
 * bzsolt (core, porting)
 * janjongboom (mbed OS port)
+* ossy-szeged (test infrastructure, Windows port)
+* szilagyiadam (ES features)
 
