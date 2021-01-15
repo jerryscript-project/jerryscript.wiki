@@ -8,10 +8,10 @@
 * yichoi (Steering Committee, Project main contact)
 * robertsipka (jerry-core, porting, build system tools)
 * rerobika (ES2015)
+* ossy-szeged (test infrastructure, Windows port)
 
 #### Committers
 * bzsolt (core, porting)
 * janjongboom (mbed OS port)
-* ossy-szeged (test infrastructure, Windows port)
 * szilagyiadam (ES features)
 
