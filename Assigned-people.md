@@ -14,4 +14,4 @@
 * bzsolt (core, porting)
 * janjongboom (mbed OS port)
 * szilagyiadam (ES features)
-
+* rtakacs (porting)
