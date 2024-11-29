@@ -15,3 +15,4 @@
 * janjongboom (mbed OS port)
 * szilagyiadam (ES features)
 * rtakacs (porting)
+* gergocs(core)
